@@ -661,6 +661,14 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "silenciador-para-pr-900"
   },
   {
+    "nombre": "SILENCIADOR PARA QL1000LW",
+    "slug": "silenciador-para-ql1000lw"
+  },
+  {
+    "nombre": "SILENCIADOR PARA ROSCA DE MEDIA",
+    "slug": "silenciador-para-rosca-de-media"
+  },
+  {
     "nombre": "Set Silver Wave Discovery Junior Tele 150",
     "slug": "set-silver-wave-discovery-junior-tele-150"
   },
