@@ -1,10 +1,10 @@
 REVISIÓN AUTOMÁTICA DEL CATÁLOGO SAAVEDRA
 ============================================
-Archivos HTML revisados: 401
-Imágenes disponibles: 1153
+Archivos HTML revisados: 402
+Imágenes disponibles: 1156
 Referencias rotas: 0
 Grupos de imágenes duplicadas: 14
-Imágenes sin uso: 389
+Imágenes sin uso: 390
 Fichas sin enlace desde el índice: 38
 Enlaces del índice sin ficha: 0
 Errores de navegación interna: 0
@@ -97,6 +97,7 @@ img\producto_725.png
 img\producto_726.jpg
 img\producto_728.jpg
 img\producto_832.jpg
+img\social\1-2-con-rosca-de-aluminio-3669a0fe56fe.jpg
 img\social\abrazadera-1-riel-pr900-c11377a4e2ad.jpg
 img\social\abrazadera-ajustable-con-riel-f9f3b3ffc62b.jpg
 img\social\aceite-para-bombin-pcp-3f430a2cb700.jpg

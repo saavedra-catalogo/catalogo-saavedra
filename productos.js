@@ -697,6 +697,10 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "m22-con-rosca-de-aluminio"
   },
   {
+    "nombre": "1/2 CON ROSCA DE ALUMINIO",
+    "slug": "1-2-con-rosca-de-aluminio"
+  },
+  {
     "nombre": "Set Silver Wave Discovery Junior Tele 150",
     "slug": "set-silver-wave-discovery-junior-tele-150"
   },
