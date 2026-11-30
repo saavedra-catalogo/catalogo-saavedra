@@ -657,36 +657,44 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "postonera-500u"
   },
   {
-    "nombre": "SILENCIADOR PARA PR 900",
-    "slug": "silenciador-para-pr-900"
+    "nombre": "PR 900",
+    "slug": "pr-900"
   },
   {
-    "nombre": "SILENCIADOR PARA QL1000LW",
-    "slug": "silenciador-para-ql1000lw"
+    "nombre": "QL1000LW",
+    "slug": "ql1000lw"
   },
   {
-    "nombre": "SILENCIADOR PARA ROSCA DE MEDIA",
-    "slug": "silenciador-para-rosca-de-media"
+    "nombre": "ROSCA 1/2",
+    "slug": "rosca-1-2"
   },
   {
-    "nombre": "SILENCIADOR PARA ALPHA / P10",
-    "slug": "silenciador-para-alpha-p10"
+    "nombre": "ALPHA / P10",
+    "slug": "alpha-p10"
   },
   {
-    "nombre": "SILENCIADOR PARA NOVA VISTA LEVIATHAN R2",
-    "slug": "silenciador-para-nova-vista-leviathan-r2"
+    "nombre": "NOVA VISTA LEVIATHAN R1-R2",
+    "slug": "nova-vista-leviathan-r1-r2"
   },
   {
-    "nombre": "SILENCIADOR PARA P35",
-    "slug": "silenciador-para-p35"
+    "nombre": "P35",
+    "slug": "p35"
   },
   {
-    "nombre": "SILENCIADOR PARA QM23XL-B",
-    "slug": "silenciador-para-qm23xl-b"
+    "nombre": "QM23XL-B",
+    "slug": "qm23xl-b"
   },
   {
-    "nombre": "SILENCIADOR M25 GEN 2",
-    "slug": "silenciador-m25-gen-2"
+    "nombre": "M25 GEN 2",
+    "slug": "m25-gen-2"
+  },
+  {
+    "nombre": "M25 CON ROSCA DE ALUMINIO",
+    "slug": "m25-con-rosca-de-aluminio"
+  },
+  {
+    "nombre": "M22 CON ROSCA DE ALUMINIO",
+    "slug": "m22-con-rosca-de-aluminio"
   },
   {
     "nombre": "Set Silver Wave Discovery Junior Tele 150",

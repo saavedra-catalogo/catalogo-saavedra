@@ -1,10 +1,10 @@
-Productos activos procesados: 364
+Productos activos procesados: 366
 Productos desactivados: 2
 Tarjetas retiradas del índice: 1
 Subcategorías vacías retiradas del menú: 1
 Menús reordenados: 4
-Redirecciones históricas creadas: 29
+Redirecciones históricas creadas: 38
 Imágenes no encontradas: 0
 Favicon generado: sí
-URLs en sitemap: 365
+URLs en sitemap: 367
 

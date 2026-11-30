@@ -1,11 +1,11 @@
 REVISIÓN AUTOMÁTICA DEL CATÁLOGO SAAVEDRA
 ============================================
-Archivos HTML revisados: 390
-Imágenes disponibles: 1147
+Archivos HTML revisados: 401
+Imágenes disponibles: 1153
 Referencias rotas: 0
 Grupos de imágenes duplicadas: 14
-Imágenes sin uso: 387
-Fichas sin enlace desde el índice: 29
+Imágenes sin uso: 389
+Fichas sin enlace desde el índice: 38
 Enlaces del índice sin ficha: 0
 Errores de navegación interna: 0
 Errores SEO/URL: 0
@@ -55,6 +55,15 @@ poleron-t14.html
 poleron-t16-2.html
 poleron-t16-3.html
 poleron-t16.html
+silenciador-m25-gen-2.html
+silenciador-para-alpha-p10.html
+silenciador-para-m25-con-rosca-de-aluminio.html
+silenciador-para-nova-vista-leviathan-r2.html
+silenciador-para-p35.html
+silenciador-para-pr-900.html
+silenciador-para-ql1000lw.html
+silenciador-para-qm23xl-b.html
+silenciador-para-rosca-de-media.html
 vibrax-gilded-2.html
 vibrax-gilded.html
 vinilo-hart-dirty-minnow-80-mm-9-g-color04.html
@@ -302,6 +311,7 @@ img\social\kit-o-rings-p35-8a240e437687.jpg
 img\social\kit-o-rings-pr900-2-47c2c8bafe62.jpg
 img\social\kit-o-rings-pr900-47c2c8bafe62.jpg
 img\social\kit-palanca-y-cerrojo-pr900-866785d5fb29.jpg
+img\social\m22-con-rosca-de-aluminio-840cd9c0c190.jpg
 img\social\maleta-rigida-2-14e8e70d1a14.jpg
 img\social\maleta-rigida-84a8ae458900.jpg
 img\social\maleta-rigida-stinger-para-rifle-con-mira-telescopica-9e54826adadc.jpg
@@ -404,6 +414,7 @@ img\social\set-silver-wave-megacast-spinning-210-3563dbdaccd1.jpg
 img\social\short-realtree-999c7137fcd6.jpg
 img\social\silenciador-m25-gen-2-eb3837b59ad0.jpg
 img\social\silenciador-para-alpha-p10-56859646a26e.jpg
+img\social\silenciador-para-m25-con-rosca-de-aluminio-40780f122ae9.jpg
 img\social\silenciador-para-nova-vista-leviathan-r2-74142a0f2839.jpg
 img\social\silenciador-para-p35-d844d9311aa5.jpg
 img\social\silenciador-para-pr-900-953e86132274.jpg
