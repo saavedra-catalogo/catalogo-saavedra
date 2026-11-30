@@ -669,6 +669,22 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "silenciador-para-rosca-de-media"
   },
   {
+    "nombre": "SILENCIADOR PARA ALPHA / P10",
+    "slug": "silenciador-para-alpha-p10"
+  },
+  {
+    "nombre": "SILENCIADOR PARA NOVA VISTA LEVIATHAN R2",
+    "slug": "silenciador-para-nova-vista-leviathan-r2"
+  },
+  {
+    "nombre": "SILENCIADOR PARA P35",
+    "slug": "silenciador-para-p35"
+  },
+  {
+    "nombre": "SILENCIADOR PARA QM23XL-B",
+    "slug": "silenciador-para-qm23xl-b"
+  },
+  {
     "nombre": "Set Silver Wave Discovery Junior Tele 150",
     "slug": "set-silver-wave-discovery-junior-tele-150"
   },
