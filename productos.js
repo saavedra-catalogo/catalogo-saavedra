@@ -685,6 +685,10 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "silenciador-para-qm23xl-b"
   },
   {
+    "nombre": "SILENCIADOR M25 GEN 2",
+    "slug": "silenciador-m25-gen-2"
+  },
+  {
     "nombre": "Set Silver Wave Discovery Junior Tele 150",
     "slug": "set-silver-wave-discovery-junior-tele-150"
   },

@@ -1,10 +1,10 @@
 REVISIÓN AUTOMÁTICA DEL CATÁLOGO SAAVEDRA
 ============================================
-Archivos HTML revisados: 389
-Imágenes disponibles: 1144
+Archivos HTML revisados: 390
+Imágenes disponibles: 1147
 Referencias rotas: 0
 Grupos de imágenes duplicadas: 14
-Imágenes sin uso: 386
+Imágenes sin uso: 387
 Fichas sin enlace desde el índice: 29
 Enlaces del índice sin ficha: 0
 Errores de navegación interna: 0
@@ -402,6 +402,7 @@ img\social\set-silver-wave-discovery-junior-tele-150-da5925b01f8c.jpg
 img\social\set-silver-wave-megacast-junior-160-a2b168932c11.jpg
 img\social\set-silver-wave-megacast-spinning-210-3563dbdaccd1.jpg
 img\social\short-realtree-999c7137fcd6.jpg
+img\social\silenciador-m25-gen-2-eb3837b59ad0.jpg
 img\social\silenciador-para-alpha-p10-56859646a26e.jpg
 img\social\silenciador-para-nova-vista-leviathan-r2-74142a0f2839.jpg
 img\social\silenciador-para-p35-d844d9311aa5.jpg
