@@ -681,12 +681,12 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "m25s"
   },
   {
-    "nombre": "P35",
-    "slug": "p35"
-  },
-  {
     "nombre": "PP750",
     "slug": "pp750"
+  },
+  {
+    "nombre": "P35",
+    "slug": "p35"
   },
   {
     "nombre": "QM23XL-B",
