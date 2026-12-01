@@ -685,8 +685,8 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "qm23xl-b"
   },
   {
-    "nombre": "M25 GEN 2",
-    "slug": "m25-gen-2"
+    "nombre": "M25S",
+    "slug": "m25s"
   },
   {
     "nombre": "M25 CON ROSCA DE ALUMINIO",
@@ -699,6 +699,10 @@ window.PRODUCTOS_SAAVEDRA = [
   {
     "nombre": "1/2 CON ROSCA DE ALUMINIO",
     "slug": "1-2-con-rosca-de-aluminio"
+  },
+  {
+    "nombre": "PR900 CON ROSCA DE ALUMINIO",
+    "slug": "pr900-con-rosca-de-aluminio"
   },
   {
     "nombre": "Set Silver Wave Discovery Junior Tele 150",
