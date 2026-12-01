@@ -1,10 +1,10 @@
 REVISIÓN AUTOMÁTICA DEL CATÁLOGO SAAVEDRA
 ============================================
-Archivos HTML revisados: 404
-Imágenes disponibles: 1159
+Archivos HTML revisados: 405
+Imágenes disponibles: 1162
 Referencias rotas: 0
 Grupos de imágenes duplicadas: 14
-Imágenes sin uso: 391
+Imágenes sin uso: 392
 Fichas sin enlace desde el índice: 39
 Enlaces del índice sin ficha: 0
 Errores de navegación interna: 0
@@ -380,6 +380,7 @@ img\social\poleron-t16-2-d6ffa7012f35.jpg
 img\social\poleron-t16-3-7b6628f5b631.jpg
 img\social\postonera-250u-3d15d68e9a99.jpg
 img\social\postonera-500u-55fa7cf6f810.jpg
+img\social\pp750-fdc3fcaa9693.jpg
 img\social\pr900-con-rosca-de-aluminio-179db171d2fa.jpg
 img\social\predator-polymag-22-5-5-mm-a0122cd894b4.jpg
 img\social\rapala-combo-pack-c60d3b2a584c.jpg

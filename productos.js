@@ -677,16 +677,20 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "nova-vista-leviathan-r1-r2"
   },
   {
+    "nombre": "M25S",
+    "slug": "m25s"
+  },
+  {
     "nombre": "P35",
     "slug": "p35"
   },
   {
-    "nombre": "QM23XL-B",
-    "slug": "qm23xl-b"
+    "nombre": "PP750",
+    "slug": "pp750"
   },
   {
-    "nombre": "M25S",
-    "slug": "m25s"
+    "nombre": "QM23XL-B",
+    "slug": "qm23xl-b"
   },
   {
     "nombre": "M25 CON ROSCA DE ALUMINIO",
