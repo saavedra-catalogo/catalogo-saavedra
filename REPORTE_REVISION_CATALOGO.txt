@@ -1,10 +1,10 @@
 REVISIÓN AUTOMÁTICA DEL CATÁLOGO SAAVEDRA
 ============================================
-Archivos HTML revisados: 405
-Imágenes disponibles: 1162
+Archivos HTML revisados: 406
+Imágenes disponibles: 1165
 Referencias rotas: 0
 Grupos de imágenes duplicadas: 14
-Imágenes sin uso: 392
+Imágenes sin uso: 393
 Fichas sin enlace desde el índice: 39
 Enlaces del índice sin ficha: 0
 Errores de navegación interna: 0
@@ -130,6 +130,7 @@ img\social\banco-de-tiro-ajustable-4e94b758a3f8.jpg
 img\social\bateria-liitokala-18650-3500mah-2b62ffb99c29.jpg
 img\social\bateria-liitokala-21700-5000mah-be38f2faea92.jpg
 img\social\bateria-vapcell-n40-18650-4000mah-98de26e8334b.jpg
+img\social\beeman-raider-5b26b0d3bef6.jpg
 img\social\bipode-tipo-accutac-para-riel-picatinny-9027831c2b24.jpg
 img\social\bipode-tipo-atlas-para-riel-picatinny-bfee2b9e12c3.jpg
 img\social\blanco-reactivo-adhesivo-2-37f5fba42c8f.jpg

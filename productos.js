@@ -709,6 +709,10 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "pr900-con-rosca-de-aluminio"
   },
   {
+    "nombre": "BEEMAN RAIDER",
+    "slug": "beeman-raider"
+  },
+  {
     "nombre": "Set Silver Wave Discovery Junior Tele 150",
     "slug": "set-silver-wave-discovery-junior-tele-150"
   },
