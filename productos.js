@@ -1273,6 +1273,10 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "flotador-bulbo-40-mm-transparente-x2"
   },
   {
+    "nombre": "PLUMILLA ARTESANAL",
+    "slug": "plumilla-artesanal"
+  },
+  {
     "nombre": "CHINGUILLO  MADERA CON MALLA DE SILICONA",
     "slug": "chinguillo-madera-con-malla-de-silicona"
   },
