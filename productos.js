@@ -1097,6 +1097,18 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "senuelos-de-silicona-tipo-lombriz"
   },
   {
+    "nombre": "Mosca Emergente para Pejerrey Chileno",
+    "slug": "mosca-emergente-para-pejerrey-chileno"
+  },
+  {
+    "nombre": "Mosca Ninfa para Pejerrey Chileno",
+    "slug": "mosca-ninfa-para-pejerrey-chileno"
+  },
+  {
+    "nombre": "Mosca Larva para Pejerrey Chileno",
+    "slug": "mosca-larva-para-pejerrey-chileno"
+  },
+  {
     "nombre": "FISHBITES BAG O’ WORMS EARTHWORM",
     "slug": "fishbites-bag-o-worms-earthworm"
   },
@@ -1311,18 +1323,6 @@ window.PRODUCTOS_SAAVEDRA = [
   {
     "nombre": "Moscas Secas para Pejerrey Chileno",
     "slug": "moscas-secas-para-pejerrey-chileno"
-  },
-  {
-    "nombre": "Mosca Emergente para Pejerrey Chileno",
-    "slug": "mosca-emergente-para-pejerrey-chileno"
-  },
-  {
-    "nombre": "Mosca Ninfa para Pejerrey Chileno",
-    "slug": "mosca-ninfa-para-pejerrey-chileno"
-  },
-  {
-    "nombre": "Mosca Larva para Pejerrey Chileno",
-    "slug": "mosca-larva-para-pejerrey-chileno"
   },
   {
     "nombre": "HABIT REALTREE EDGE",
