@@ -1317,6 +1317,14 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "mosca-emergente-para-pejerrey-chileno"
   },
   {
+    "nombre": "Mosca Ninfa para Pejerrey Chileno",
+    "slug": "mosca-ninfa-para-pejerrey-chileno"
+  },
+  {
+    "nombre": "Mosca Larva para Pejerrey Chileno",
+    "slug": "mosca-larva-para-pejerrey-chileno"
+  },
+  {
     "nombre": "HABIT REALTREE EDGE",
     "slug": "habit-realtree-edge"
   },
