@@ -1309,6 +1309,10 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "empatador-de-anzuelo"
   },
   {
+    "nombre": "Moscas Secas para Pejerrey Chileno",
+    "slug": "moscas-secas-para-pejerrey-chileno"
+  },
+  {
     "nombre": "HABIT REALTREE EDGE",
     "slug": "habit-realtree-edge"
   },
