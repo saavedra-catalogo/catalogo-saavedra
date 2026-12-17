@@ -1,10 +1,10 @@
 REVISIÓN AUTOMÁTICA DEL CATÁLOGO SAAVEDRA
 ============================================
-Archivos HTML revisados: 408
-Imágenes disponibles: 1177
+Archivos HTML revisados: 409
+Imágenes disponibles: 1184
 Referencias rotas: 0
 Grupos de imágenes duplicadas: 14
-Imágenes sin uso: 395
+Imágenes sin uso: 396
 Fichas sin enlace desde el índice: 39
 Enlaces del índice sin ficha: 0
 Errores de navegación interna: 0
@@ -329,6 +329,7 @@ img\social\monturas-discovery-para-riel-de-11-mm-9e2040a490d1.jpg
 img\social\monturas-discovery-para-riel-picatinny-c1dcf39651d7.jpg
 img\social\monturas-westhunter-alta-para-riel-11-mm-2-67d9c707c2fc.jpg
 img\social\monturas-westhunter-alta-para-riel-picatinny-2-ae00cb5faf32.jpg
+img\social\mosca-emergente-para-pejerrey-chileno-76d9f19ba038.jpg
 img\social\moscas-secas-para-pejerrey-chileno-8132085f9a31.jpg
 img\social\multifilamento-asari-kazuma-gloss-max-8-hebras-0-04-mm-150-m-63988a0e8e0d.jpg
 img\social\multifilamento-asari-kazuma-gloss-max-8-hebras-0-16-mm-300-m-9b32457dfde4.jpg
