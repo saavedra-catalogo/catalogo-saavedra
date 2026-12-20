@@ -1,8 +1,8 @@
 Productos activos procesados: 375
 Productos desactivados: 2
 Tarjetas retiradas del índice: 1
-Subcategorías vacías retiradas del menú: 15
-Menús reordenados: 6
+Subcategorías vacías retiradas del menú: 1
+Menús reordenados: 4
 Redirecciones históricas creadas: 39
 Imágenes no encontradas: 0
 Favicon generado: sí
