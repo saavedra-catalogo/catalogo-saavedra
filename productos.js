@@ -1293,16 +1293,16 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "pluma-artesanal"
   },
   {
+    "nombre": "PLUMA DE ESPINA ARTESANAL",
+    "slug": "pluma-de-espina-artesanal"
+  },
+  {
     "nombre": "Flotador de Corcho Artesanal 21.8cm",
     "slug": "flotador-de-corcho-artesanal-21-8cm"
   },
   {
     "nombre": "Flotador de corcho artesanal 25.1mm",
     "slug": "flotador-de-corcho-artesanal-25-1mm"
-  },
-  {
-    "nombre": "PLUMA DE ESPINA ARTESANAL",
-    "slug": "pluma-de-espina-artesanal"
   },
   {
     "nombre": "CHINGUILLO  MADERA CON MALLA DE SILICONA",
