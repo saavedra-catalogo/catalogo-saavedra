@@ -1,11 +1,11 @@
 REVISIÓN AUTOMÁTICA DEL CATÁLOGO SAAVEDRA
 ============================================
-Archivos HTML revisados: 412
-Imágenes disponibles: 1198
+Archivos HTML revisados: 414
+Imágenes disponibles: 1202
 Referencias rotas: 0
 Grupos de imágenes duplicadas: 14
-Imágenes sin uso: 399
-Fichas sin enlace desde el índice: 39
+Imágenes sin uso: 400
+Fichas sin enlace desde el índice: 40
 Enlaces del índice sin ficha: 0
 Errores de navegación interna: 0
 Errores SEO/URL: 0
@@ -50,6 +50,7 @@ cucharilla-giratoria-yokozuna-piker-28-g-85-mm-3.html
 cucharilla-giratoria-yokozuna-piker-28-g-85-mm-4.html
 cucharilla-giratoria-yokozuna-piker-28-g-85-mm.html
 m25-gen-2.html
+plumilla-artesanal.html
 pntalon-cargo-habit.html
 poleron-t-s.html
 poleron-t14.html
@@ -261,6 +262,7 @@ img\social\flotador-balsa-thkfish-5-g-9197164ceb36.jpg
 img\social\flotador-balsa-thkfish-tipo-lapiz-4-g-b42212d7b61f.jpg
 img\social\flotador-bulbo-40-mm-transparente-x2-353b00bf7492.jpg
 img\social\flotador-de-corcho-artesanal-21-8cm-655618e1534b.jpg
+img\social\flotador-de-corcho-artesanal-25-1mm-15c89efb895d.jpg
 img\social\fluorocarbono-asari-fc100-0-18-mm-50-m-fce8b87ee37f.jpg
 img\social\fluorocarbono-asari-fc100-0-28-mm-50-m-6a74a259fb76.jpg
 img\social\foco-recargable-1500w-luz-blanca-23de272bc4d7.jpg

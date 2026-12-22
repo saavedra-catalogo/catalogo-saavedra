@@ -1289,12 +1289,16 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "flotador-bulbo-40-mm-transparente-x2"
   },
   {
-    "nombre": "PLUMILLA ARTESANAL",
-    "slug": "plumilla-artesanal"
+    "nombre": "PLUMA ARTESANAL",
+    "slug": "pluma-artesanal"
   },
   {
     "nombre": "Flotador de Corcho Artesanal 21.8cm",
     "slug": "flotador-de-corcho-artesanal-21-8cm"
+  },
+  {
+    "nombre": "Flotador de corcho artesanal 25.1mm",
+    "slug": "flotador-de-corcho-artesanal-25-1mm"
   },
   {
     "nombre": "CHINGUILLO  MADERA CON MALLA DE SILICONA",
