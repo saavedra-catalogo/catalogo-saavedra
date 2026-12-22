@@ -1293,6 +1293,10 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "plumilla-artesanal"
   },
   {
+    "nombre": "Flotador de Corcho Artesanal 21.8cm",
+    "slug": "flotador-de-corcho-artesanal-21-8cm"
+  },
+  {
     "nombre": "CHINGUILLO  MADERA CON MALLA DE SILICONA",
     "slug": "chinguillo-madera-con-malla-de-silicona"
   },
