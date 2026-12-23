@@ -1,10 +1,10 @@
 REVISIÓN AUTOMÁTICA DEL CATÁLOGO SAAVEDRA
 ============================================
 Archivos HTML revisados: 415
-Imágenes disponibles: 1206
+Imágenes disponibles: 1208
 Referencias rotas: 0
 Grupos de imágenes duplicadas: 14
-Imágenes sin uso: 402
+Imágenes sin uso: 404
 Fichas sin enlace desde el índice: 40
 Enlaces del índice sin ficha: 0
 Errores de navegación interna: 0
@@ -84,6 +84,8 @@ img\img_333_4650466da2bf.png
 img\img_345_84992b1ae2bb.png
 img\producto_1034.jpg
 img\producto_1113.jpg
+img\producto_1116.jpg
+img\producto_1121.jpg
 img\producto_214.webp
 img\producto_220.webp
 img\producto_226.webp
@@ -262,8 +264,8 @@ img\social\fishbites-bag-o-worms-earthworm-7df06e9bed02.jpg
 img\social\flotador-balsa-thkfish-5-g-9197164ceb36.jpg
 img\social\flotador-balsa-thkfish-tipo-lapiz-4-g-b42212d7b61f.jpg
 img\social\flotador-bulbo-40-mm-transparente-x2-353b00bf7492.jpg
-img\social\flotador-de-corcho-artesanal-21-8cm-43bbad78607b.jpg
-img\social\flotador-de-corcho-artesanal-25-1mm-15c89efb895d.jpg
+img\social\flotador-de-corcho-artesanal-21-8cm-913b1df2d3c3.jpg
+img\social\flotador-de-corcho-artesanal-25-1mm-1f668611b711.jpg
 img\social\fluorocarbono-asari-fc100-0-18-mm-50-m-fce8b87ee37f.jpg
 img\social\fluorocarbono-asari-fc100-0-28-mm-50-m-6a74a259fb76.jpg
 img\social\foco-recargable-1500w-luz-blanca-23de272bc4d7.jpg
