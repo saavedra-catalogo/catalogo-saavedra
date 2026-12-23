@@ -1337,6 +1337,10 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "empatador-de-anzuelo"
   },
   {
+    "nombre": "Caja de accesorios",
+    "slug": "caja-de-accesorios"
+  },
+  {
     "nombre": "HABIT REALTREE EDGE",
     "slug": "habit-realtree-edge"
   },

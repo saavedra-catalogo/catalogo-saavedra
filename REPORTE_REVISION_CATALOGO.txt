@@ -1,10 +1,10 @@
 REVISIÓN AUTOMÁTICA DEL CATÁLOGO SAAVEDRA
 ============================================
-Archivos HTML revisados: 417
-Imágenes disponibles: 1209
+Archivos HTML revisados: 418
+Imágenes disponibles: 1213
 Referencias rotas: 0
 Grupos de imágenes duplicadas: 14
-Imágenes sin uso: 405
+Imágenes sin uso: 406
 Fichas sin enlace desde el índice: 42
 Enlaces del índice sin ficha: 0
 Errores de navegación interna: 0
@@ -152,6 +152,7 @@ img\social\cabezas-plomadas-micro-head-luminiscente-4g-5-unidades-099b300afbfe.j
 img\social\cabezas-plomadas-naranjas-2-5-g-pack-de-10-unidades-8b37e0288a73.jpg
 img\social\cabezas-plomadas-naranjas-3-5-g-pack-de-10-unidades-08b3b969080b.jpg
 img\social\cabezas-plomadas-verde-limon-chartreuse-2-5-g-pack-de-10-unidades-d506e8c8dd5b.jpg
+img\social\caja-de-accesorios-7cbb8b5d47de.jpg
 img\social\camisa-magellan-mossy-oak-brush-ea9b1e3936b7.jpg
 img\social\cana-okuma-epixor-epx-s-632ul-1-90-m-80cf7312f7bb.jpg
 img\social\cana-okuma-silverside-1-80-m-l-a79526f50a90.jpg
