@@ -1297,11 +1297,11 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "pluma-de-espina-artesanal"
   },
   {
-    "nombre": "Flotador de Corcho Artesanal 21.8cm",
-    "slug": "flotador-de-corcho-artesanal-21-8cm"
+    "nombre": "Flotador de Corcho Artesanal 21.8mm",
+    "slug": "flotador-de-corcho-artesanal-21-8mm"
   },
   {
-    "nombre": "Flotador de corcho artesanal 51.3mm",
+    "nombre": "Flotador de Corcho Artesanal 51.3mm",
     "slug": "flotador-de-corcho-artesanal-51-3mm"
   },
   {
