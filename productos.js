@@ -1301,8 +1301,8 @@ window.PRODUCTOS_SAAVEDRA = [
     "slug": "flotador-de-corcho-artesanal-21-8cm"
   },
   {
-    "nombre": "Flotador de corcho artesanal 25.1mm",
-    "slug": "flotador-de-corcho-artesanal-25-1mm"
+    "nombre": "Flotador de corcho artesanal 51.3mm",
+    "slug": "flotador-de-corcho-artesanal-51-3mm"
   },
   {
     "nombre": "CHINGUILLO  MADERA CON MALLA DE SILICONA",
